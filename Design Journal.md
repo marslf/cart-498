@@ -187,7 +187,7 @@ I chose this track for many reasons. I am interested in game design and want to 
 
 ## User Flows 
 
-![[userflows.png]]
+![user flows](userflows.png)
  
 # Week 3
 
@@ -345,7 +345,7 @@ These comments made me realize that clarity isn't only about whether information
 
 # Week 5
 
-This week I focused on exploring the visual language of Bitten and establishing a more cohesive aesthetic for the interface. Following the production team's suggestion to dedicate some time to UI art and atmosphere, I wanted to develop a visual direction that reflected the high-society gothic gala setting of the game, while still keeping usability and clarity as priorities.
+This week I focused on exploring the visual language of Bitten Ball and establishing a more cohesive aesthetic for the interface. Following the production team's suggestion to dedicate some time to UI art and atmosphere, I wanted to develop a visual direction that reflected the high-society gothic gala setting of the game, while still keeping usability and clarity as priorities.
 
 I experimented with different colour palettes, typography, and overall moods before settling on a darker and more atmospheric direction. The final palette uses different shades of burgundy, ranging from very dark tones that are almost black for backgrounds, to lighter burgundy shades for headers and important interactive elements. I paired these with off-white text for primary information and light grey for secondary information, creating contrast and a clearer visual hierarchy without introducing too many competing colours.
 
@@ -543,10 +543,12 @@ Overall, these additions helped move the prototype beyond simply demonstrating i
 I think the phase progression indicator and tutorial are particularly important because they address two different aspects of the same problem: understanding what is happening now and understanding how the game works as a whole. The Knight, meanwhile, adds another layer to the gameplay while giving me an opportunity to explore how a new role and its secret interaction can be integrated into the existing interface.
 
 One thing I had to keep in mind throughout development was avoiding unnecessary complexity. Each new feature needed to serve a clear purpose and remain consistent with the original design pillars, particularly clarity, privacy, and supporting the physical game.
+
 # Week 10
+
 ## Design Review #3
 
-**Prototype #2*3
+**Prototype #3**
 
 Editor view: https://www.figma.com/design/9I0OBNFs6BNhQ0A5hVuHTu/Bitten-Ball---prototype-3?node-id=0-1&t=TlwFFoJqTEaG9T4n-1
 
@@ -559,3 +561,130 @@ Prototype B:
 https://www.figma.com/proto/9I0OBNFs6BNhQ0A5hVuHTu/Bitten-Ball---prototype-3?node-id=12-4020&t=uMhFtJWDZR063RJ5-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=12%3A4020&show-proto-sidebar=1
 
 Google forms survey: https://docs.google.com/forms/d/e/1FAIpQLSeWLbi2f2H8rX8IPhItGkufran5K2P0C32wA1lIVwM1g3lxZg/viewform?usp=dialog 
+
+## Feedback and Reflection
+
+For the third design review, I presented two versions of the prototype. 
+At this stage, the project included a much more complete gameplay experience, with the tutorial, phase progression indicator, and Knight role added to the original interactions.
+
+The feedback was generally positive, particularly regarding the completeness of the prototype, the two different interface versions, and the overall visual identity. 
+The feedback also helped me identify some areas that could still be improved:
+
+- _More thematic elements:_ Some parts of the shared room display could use more visual details to better communicate the atmosphere and setting of the game.
+- _Game identity:_ Although the interface was clear and organized, some elements still felt more like a standard application than an actual game experience.
+- _Visual direction:_ Version B was noted as having more energy, which encouraged me to explore that direction further.
+
+One thing I took away from this review was that having a consistent visual identity does not necessarily mean that the interface fully communicates the personality of the game. 
+The mobile interface and shared display were becoming more cohesive, but I still wanted the overall experience to feel more immersive and connected to the gothic ball setting.
+
+The feedback also encouraged me to think beyond the individual screens and consider how the interfaces work together as one experience. 
+I decided to focus my final iteration on strengthening the atmosphere, especially on the shared room display, 
+while keeping the interactions and information hierarchy that had already been established.
+
+# Week 11
+
+## Final Prototype Development 
+
+Following the third design review, I focused on refining the prototype and bringing the different parts of the experience together. 
+Rather than introducing several new gameplay features, I wanted to use this stage to improve the overall presentation, visual consistency, 
+and connection between the mobile interface and shared room display.
+
+### 1- Refining the visual direction
+
+Based on the feedback from the previous review, I decided to continue developing Version B, which had a stronger visual direction and felt more energetic. 
+I experimented further with its appearance, moving towards a darker red and burgundy palette to create a more distinctive gothic atmosphere.
+
+I wanted the interface to feel less like a standard application and more like a game set during an elegant, eerie vampire ball. 
+I therefore explored ways to introduce more atmosphere through colour, backgrounds, decorative details, and visual hierarchy, while keeping the text and interactive elements readable.
+
+I also wanted to make sure that the visual direction remained consistent across the different screens rather than having the mobile interface and shared display feel like separate products.
+
+### 2- Developing the shared room display
+
+One of my main priorities was improving the large shared-screen interface. Since the mobile interface already handled private information and individual actions, 
+I wanted the shared display to feel like the public-facing part of the same game world.
+
+I explored a more atmospheric presentation using a castle background, darker colours, and stronger visual hierarchy. 
+I also worked on making the information readable from a distance, particularly phase titles, instructions, timers, and important game results.
+
+An important consideration was maintaining the separation between public and private information. 
+The shared display should communicate the current phase and relevant outcomes without revealing secret roles, vampire selections, or the Knight's protection choice.
+
+I also wanted the timers and phase information to feel consistent between the two interfaces. 
+The goal was to make it clear that both screens were communicating the same game state, even though they serve different purposes.
+
+### 3- Final interaction and presentation details
+
+Alongside the visual refinements, I worked on a few smaller details to make the prototype feel more complete:
+
+- Added a return-to-start option so the prototype could be restarted more easily.
+- Added a final sign-off screen after the last game results to clearly communicate that the experience had ended.
+- Explored subtle transitions and animations to make phase changes and important results feel more polished.
+- Continued refining the relationship between the mobile screens and their corresponding shared-screen states.
+
+I wanted these additions to improve the overall experience without changing the core gameplay or adding unnecessary interactions. 
+The goal was to make the prototype feel more cohesive and complete, rather than simply adding more features.
+
+## Reflection
+
+This final development stage was mostly about finding the right balance between visual atmosphere and usability. 
+The earlier versions had established the basic structure and interactions, 
+but the feedback from the third review made me realize that the presentation could do more to communicate the identity of the game.
+
+I also found that designing the shared display required a different approach from designing the mobile interface. 
+The phone screens need to prioritize private information and quick interactions, while the shared display needs to communicate information clearly to an entire room. 
+Making both interfaces feel connected without giving them identical layouts was an important part of the final refinement.
+
+# Week 12
+
+## Final Presentation
+
+For the final presentation, I focused on showing the development of Bitten Ball throughout the project, 
+from the initial low-fidelity prototype to the more complete final direction.
+
+Rather than presenting every screen individually, I wanted to highlight the main design decisions and how they evolved through experimentation, testing, and feedback. 
+I prepared a short walkthrough of the prototype to demonstrate how the mobile and shared room interfaces work together.
+
+I also wanted to show some of the visual exploration that took place throughout the project, including the different colour palettes, typography choices, and changes to the overall aesthetic. 
+Comparing the earlier grayscale prototype with the final gothic direction helped demonstrate how the visual identity developed over time.
+
+## Final Outcome
+
+The final prototype brings together the main features developed throughout the semester:
+
+- A private mobile interface for role information, secret actions, and individual voting.
+- A shared room display for public game phases, instructions, timers, and results.
+- An optional tutorial to introduce the game and its mechanics.
+- A phase progression indicator to help players follow the gameplay loop.
+- The Knight role and its private protective action.
+- A consistent visual identity inspired by the gothic vampire-ball setting.
+
+One of the main goals throughout the project was to make sure that the two interfaces supported each other without compromising their different purposes. 
+The mobile interface handles private interactions, while the shared display helps guide the group through the experience. 
+I wanted the technology to support the physical and social aspects of the game rather than distract from them.
+
+# Final Reflection
+
+Looking back at the project, one of the biggest things I learned was how much a design can change through experimentation and feedback. 
+My initial focus was mainly on getting the interactions and information hierarchy right. 
+As the project developed, I spent more time exploring the visual identity, improving the overall gameplay flow, and thinking about how the different interfaces work together.
+
+The design reviews were especially useful because they helped me identify problems that I might not have noticed while working on the prototype myself. 
+Some changes were relatively small, such as improving timer clarity and text readability, while others led to larger additions 
+like the tutorial, phase progression indicator, and Knight role.
+
+I also enjoyed having the opportunity to experiment with different visual directions rather than settling on the first aesthetic I explored. 
+This helped me understand how visual design can contribute to the identity and atmosphere of a game while still needing to serve practical usability goals.
+
+Overall, Bitten Ball allowed me to explore the relationship between game design and interface design, 
+particularly in a project where two different interfaces need to communicate with each other. 
+I am happy with how the project evolved from a simple interaction-focused prototype into a more complete and visually developed game experience.
+
+## Final Prototype
+
+**Final figma prototype:** [Bitten Ball - flow start](https://www.figma.com/proto/JKyNmWv2yW6wt0I4uhbQ6K/Bitten-Ball---Final-Prototype?node-id=19-32&t=yx7ks1CaiQp6eHG7-1&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=19%3A32)
+
+**Final figma prototype - editor view:** [Bitten Ball - editor](https://www.figma.com/design/JKyNmWv2yW6wt0I4uhbQ6K/Bitten-Ball---Final-Prototype?node-id=0-1&t=wWdtcJ23beMHR5To-1)
+
+**Pitch slides:** [Bitten Ball - Pitch](https://docs.google.com/presentation/d/1EbhZVRg4MUXuLaEQo8ohXJ5CcEneN0Q8471jRwOxHjc/edit?usp=sharing)
+
