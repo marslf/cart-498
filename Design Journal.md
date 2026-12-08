@@ -1,3 +1,4 @@
+# Final Design Journal - by Olivia (Mars) Lapierre-Furtado
 # Week 1
 
 ##  Topic 
